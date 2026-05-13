@@ -1,0 +1,7 @@
+project_id = "vcjeuqhihybwflwkbssp"
+
+[functions.youtube-feed]
+verify_jwt = false
+
+[functions.beatport-releases-feed]
+verify_jwt = false

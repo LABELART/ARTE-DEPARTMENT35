@@ -1,0 +1,10 @@
+project_id = "dsmsknrnszwbdypgewil"
+
+[functions.youtube-feed]
+verify_jwt = false
+
+[functions.soundcloud-feed]
+verify_jwt = false
+
+[functions.beatport-feed]
+verify_jwt = false

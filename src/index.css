@@ -1,0 +1,414 @@
+@import url("https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Source+Serif+Pro:wght@400;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Lora&display=swap");
+
+html {
+  scroll-behavior: smooth;
+}
+@import url("https://fonts.googleapis.com/css2?family=Space+Mono&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ARTE DEPARTMENT - Dark Minimal Design System */
+
+@layer base {
+  :root {
+    /* Deep Dark Palette */
+    --background: 0 0% 100%;
+    --foreground: 0 0% 0%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 0%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 0%;
+
+    /* Primary: Pure White */
+    --primary: 0 0% 5%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary: Graphite */
+    --secondary: 0 0% 96%;
+    --secondary-foreground: 0 0% 0%;
+
+    /* Muted: Subtle Gray */
+    --muted: 0 0% 96%;
+    --muted-foreground: 0 0% 45%;
+
+    /* Accent: Warm Gray */
+    --accent: 0 0% 90%;
+    --accent-foreground: 0 0% 0%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 0 0% 0%;
+    --input: 0 0% 0%;
+    --ring: 0 0% 0%;
+
+    --radius: 0rem;
+
+    /* Sidebar */
+    --sidebar-background: 0 0% 4%;
+    --sidebar-foreground: 0 0% 0%;
+    --sidebar-primary: 0 0% 0%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 0 0% 90%;
+    --sidebar-accent-foreground: 0 0% 0%;
+    --sidebar-border: 0 0% 0%;
+    --sidebar-ring: 0 0% 0%;
+
+    /* Subtle Texture */
+    --texture-noise: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+
+    /* Elegant Transitions - Ultra Slow Cinematic */
+    --transition-smooth: all 1s cubic-bezier(0.16, 1, 0.3, 1);
+    --transition-fast: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+
+    /* Shadows */
+    --shadow-subtle: 0 4px 20px -4px hsl(0 0% 0% / 0.5);
+    --shadow-elevated: 0 20px 40px -12px hsl(0 0% 0% / 0.6);
+
+    /* Chart Colors */
+    --chart-1: 12 76% 61%;
+    --chart-2: 173 58% 39%;
+    --chart-3: 197 37% 24%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+
+    /* Typography */
+    --font-sans: 'Space Grotesk', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif;
+    --font-mono: 'Space Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
+
+    --tracking-normal: 0em;
+    --spacing: 0.25rem;
+    --sidebar: 0 0% 98%;
+    --font-serif: ui-serif, Georgia, Cambria, 'Times New Roman', Times, serif;
+    --shadow-2xs: 1px 1px 0px 0px #000000;
+    --shadow-xs: 2px 2px 0px 0px #000000;
+    --shadow-sm: -2px 1px 15px -4px hsla(0, 0%, 0%, 0.3);
+    --shadow: -2px 1px 30px -4px hsla(0, 0%, 0%, 0.3);
+    --shadow-md: -2px 1px 45px -4px hsla(0, 0%, 0%, 0.3);
+    --shadow-lg: -2px 1px 75px -4px hsla(0, 0%, 0%, 0.3);
+    --shadow-xl: 16px 16px 0px 0px #000000;
+    --shadow-2xl: 24px 24px 0px 0px #000000;
+  }
+
+  .dark {
+    /* Dark mode is the default and only mode for this design */
+    --background: 0 0% 0%;
+    --foreground: 0 0% 100%;
+    --card: 0 0% 0%;
+    --card-foreground: 0 0% 100%;
+    --popover: 0 0% 0%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 0 0% 100%;
+    --primary-foreground: 0 0% 0%;
+    --secondary: 0 0% 15%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 0 0% 15%;
+    --muted-foreground: 0 0% 65%;
+    --accent: 0 0% 15%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 0% 100%;
+    --input: 0 0% 100%;
+    --ring: 0 0% 100%;
+
+    /* Signal Green - Accent color for metrics and highlights */
+    --signal: 142 70% 45%;
+    --signal-foreground: 0 0% 100%;
+
+    --chart-1: 220 70% 50%;
+    --chart-2: 160 60% 45%;
+    --chart-3: 30 80% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 340 75% 55%;
+    --sidebar: 0 0% 5%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 0 0% 100%;
+    --sidebar-primary-foreground: 0 0% 0%;
+    --sidebar-accent: 0 0% 15%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 0 0% 100%;
+    --sidebar-ring: 0 0% 100%;
+    --shadow-2xs: 1px 1px 0px 0px #ffffff;
+    --shadow-xs: 2px 2px 0px 0px #ffffff;
+    --shadow-sm: -2px 1px 15px -4px hsla(0, 0%, 0%, 0.3);
+    --shadow: -2px 1px 30px -4px hsla(0, 0%, 0%, 0.3);
+    --shadow-md: -2px 1px 45px -4px hsla(0, 0%, 0%, 0.3);
+    --shadow-lg: -2px 1px 75px -4px hsla(0, 0%, 0%, 0.3);
+    --shadow-xl: 16px 16px 0px 0px #ffffff;
+    --shadow-2xl: 24px 24px 0px 0px #ffffff;
+    --radius: 0rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    @apply scroll-smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-feature-settings: "ss01", "ss02", "cv01";
+  }
+
+  /* Typography System */
+  .text-display {
+    @apply text-5xl md:text-7xl lg:text-8xl font-light tracking-[-0.04em] leading-[0.9];
+  }
+
+  .text-headline {
+    @apply text-3xl md:text-4xl lg:text-5xl font-light tracking-[-0.03em] leading-[1.1];
+  }
+
+  .text-title {
+    @apply text-xl md:text-2xl font-normal tracking-[-0.02em] leading-[1.2];
+  }
+
+  .text-label {
+    @apply text-[10px] md:text-xs font-medium tracking-[0.15em] uppercase;
+  }
+
+  .text-body {
+    @apply text-sm md:text-base font-normal tracking-[-0.01em] leading-relaxed;
+  }
+
+  .text-caption {
+    @apply text-xs font-normal tracking-[0.02em] text-muted-foreground;
+  }
+
+  /* Noise Texture Overlay */
+  .noise-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 9999;
+    opacity: 0.03;
+    background-image: var(--texture-noise);
+  }
+
+  /* Smooth Reveal Animation */
+  .reveal {
+    @apply opacity-0 translate-y-6;
+    animation: reveal 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+
+  .reveal-delayed {
+    @apply opacity-0 translate-y-6;
+    animation: reveal 1s cubic-bezier(0.16, 1, 0.3, 1) 0.2s forwards;
+  }
+
+  .reveal-delayed-2 {
+    @apply opacity-0 translate-y-6;
+    animation: reveal 1s cubic-bezier(0.16, 1, 0.3, 1) 0.4s forwards;
+  }
+
+  @keyframes reveal {
+    to {
+      @apply opacity-100 translate-y-0;
+    }
+  }
+
+  /* Fade animations */
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  .animate-fade-in {
+    animation: fade-in 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+
+  /* Line animation */
+  .line-reveal {
+    @apply w-0;
+    animation: line-reveal 1.2s cubic-bezier(0.16, 1, 0.3, 1) 0.6s forwards;
+  }
+
+  @keyframes line-reveal {
+    to {
+      @apply w-full;
+    }
+  }
+
+  /* Hover effects - Ultra Slow Cinematic */
+  .hover-lift {
+    @apply transition-transform duration-700 ease-smooth;
+  }
+
+  .hover-lift:hover {
+    @apply -translate-y-1;
+  }
+
+  /* Grid lines */
+  .grid-lines {
+    background-image: 
+      linear-gradient(to right, hsl(var(--border)) 1px, transparent 1px),
+      linear-gradient(to bottom, hsl(var(--border)) 1px, transparent 1px);
+    background-size: 60px 60px;
+  }
+}
+
+@layer utilities {
+  /* B&W to Color transition for images */
+  .grayscale-hover {
+    @apply grayscale transition-all duration-1000 ease-smooth;
+  }
+
+  .grayscale-hover:hover {
+    @apply grayscale-0;
+  }
+
+  /* Rolling text animation for navigation - Letter by letter slot machine */
+  .nav-link-slot {
+    @apply relative block;
+  }
+
+  .nav-letter-slot {
+    @apply inline-block relative overflow-hidden;
+  }
+
+  .nav-link-slot:hover .nav-letter-original {
+    transform: translateY(-100%);
+  }
+
+  .nav-link-slot:hover .nav-letter-clone {
+    transform: translateY(-100%);
+  }
+
+  /* Legacy rolling animation (kept for backward compatibility) */
+  .nav-link-rolling {
+    @apply relative overflow-hidden block;
+    height: 1.2em;
+  }
+
+  .nav-link-rolling span {
+    @apply block transition-transform duration-700;
+    transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .nav-link-rolling::after {
+    content: attr(data-text);
+    @apply absolute left-0 block;
+    top: 100%;
+  }
+
+  .nav-link-rolling:hover span {
+    transform: translateY(-100%);
+  }
+
+  .nav-link-rolling:hover::after {
+    animation: roll-up 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+
+  @keyframes roll-up {
+    from {
+      transform: translateY(0);
+    }
+    to {
+      transform: translateY(-100%);
+    }
+  }
+
+  /* Floating animation for hero logo */
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-12px);
+    }
+  }
+
+  .animate-float {
+    animation: float 8s ease-in-out infinite;
+  }
+
+  /* Soft glow effect */
+  .logo-glow {
+    filter: drop-shadow(0 0 60px rgba(255, 255, 255, 0.25));
+  }
+
+  /* Icon hover effects */
+  .icon-premium {
+    @apply opacity-70 transition-all duration-700 ease-smooth;
+  }
+
+  .icon-premium:hover {
+    @apply opacity-100;
+    transform: scale(1.08);
+    filter: drop-shadow(0 0 12px rgba(255, 255, 255, 0.3));
+  }
+
+  /* Home button hover */
+  .home-symbol {
+    @apply opacity-60 transition-all duration-700 ease-smooth;
+  }
+
+  .home-symbol:hover {
+    @apply opacity-100;
+    transform: scale(1.05);
+  }
+
+  /* Hide scrollbar for drag scroll */
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
+/* Artera 128 — Glitch + Scanline Effects */
+@keyframes glitch-1 {
+  0%, 100% { transform: translate(0, 0); opacity: 0; }
+  20% { transform: translate(-1px, 1px); opacity: 0.6; }
+  40% { transform: translate(-2px, -1px); opacity: 0.3; }
+  60% { transform: translate(1px, 2px); opacity: 0.5; }
+  80% { transform: translate(2px, -2px); opacity: 0.2; }
+}
+
+@keyframes glitch-2 {
+  0%, 100% { transform: translate(0, 0); opacity: 0; }
+  25% { transform: translate(2px, -1px); opacity: 0.4; }
+  50% { transform: translate(-1px, 2px); opacity: 0.6; }
+  75% { transform: translate(1px, -2px); opacity: 0.3; }
+}
+
+@keyframes scanline {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(100%); }
+}
+
+.scanline-overlay::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 0%, hsl(var(--primary) / 0.08) 50%, transparent 100%);
+  height: 30%;
+  animation: scanline 4s linear infinite;
+  pointer-events: none;
+}
